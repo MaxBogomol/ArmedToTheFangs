@@ -2,6 +2,7 @@ package mod.maxbogomol.armed_to_the_fangs.registry.common.item;
 
 import mod.maxbogomol.armed_to_the_fangs.ArmedFangs;
 import mod.maxbogomol.fluffy_fur.client.render.item.LargeItemRenderer;
+import mod.maxbogomol.fluffy_fur.common.item.equipment.ScytheItem;
 import net.minecraft.client.resources.model.BakedModel;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
@@ -21,7 +22,7 @@ import java.util.Map;
 public class ArmedFangsItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ArmedFangs.MOD_ID);
 
-    public static final RegistryObject<Item> WOODEN_SCYTHE = ITEMS.register("wooden_scythe", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> WOODEN_SCYTHE = ITEMS.register("wooden_scythe", () -> new ScytheItem(Tiers.WOOD, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> WOODEN_BATTLE_KNIFE = ITEMS.register("wooden_battle_knife", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> WOODEN_RAPIER = ITEMS.register("wooden_rapier", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> WOODEN_KATANA = ITEMS.register("wooden_katana", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
@@ -35,7 +36,7 @@ public class ArmedFangsItems {
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> WOODEN_FORK = ITEMS.register("wooden_fork", () -> new SwordItem(Tiers.WOOD, -1, -1f, new Item.Properties()));
 
-    public static final RegistryObject<Item> STONE_SCYTHE = ITEMS.register("stone_scythe", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> STONE_SCYTHE = ITEMS.register("stone_scythe", () -> new ScytheItem(Tiers.STONE, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> STONE_BATTLE_KNIFE = ITEMS.register("stone_battle_knife", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> STONE_RAPIER = ITEMS.register("stone_rapier", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> STONE_KATANA = ITEMS.register("stone_katana", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
@@ -49,7 +50,7 @@ public class ArmedFangsItems {
     public static final RegistryObject<Item> STONE_SPOON = ITEMS.register("stone_spoon", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> STONE_FORK = ITEMS.register("stone_fork", () -> new SwordItem(Tiers.STONE, -1, -1f, new Item.Properties()));
 
-    public static final RegistryObject<Item> IRON_SCYTHE = ITEMS.register("iron_scythe", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> IRON_SCYTHE = ITEMS.register("iron_scythe", () -> new ScytheItem(Tiers.IRON, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> IRON_BATTLE_KNIFE = ITEMS.register("iron_battle_knife", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> IRON_RAPIER = ITEMS.register("iron_rapier", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> IRON_KATANA = ITEMS.register("iron_katana", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
@@ -63,7 +64,7 @@ public class ArmedFangsItems {
     public static final RegistryObject<Item> IRON_SPOON = ITEMS.register("iron_spoon", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> IRON_FORK = ITEMS.register("iron_fork", () -> new SwordItem(Tiers.IRON, -1, -1f, new Item.Properties()));
 
-    public static final RegistryObject<Item> GOLDEN_SCYTHE = ITEMS.register("golden_scythe", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> GOLDEN_SCYTHE = ITEMS.register("golden_scythe", () -> new ScytheItem(Tiers.GOLD, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> GOLDEN_BATTLE_KNIFE = ITEMS.register("golden_battle_knife", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> GOLDEN_RAPIER = ITEMS.register("golden_rapier", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> GOLDEN_KATANA = ITEMS.register("golden_katana", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
@@ -77,7 +78,7 @@ public class ArmedFangsItems {
     public static final RegistryObject<Item> GOLDEN_SPOON = ITEMS.register("golden_spoon", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> GOLDEN_FORK = ITEMS.register("golden_fork", () -> new SwordItem(Tiers.GOLD, -1, -1f, new Item.Properties()));
 
-    public static final RegistryObject<Item> DIAMOND_SCYTHE = ITEMS.register("diamond_scythe", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> DIAMOND_SCYTHE = ITEMS.register("diamond_scythe", () -> new ScytheItem(Tiers.DIAMOND, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> DIAMOND_BATTLE_KNIFE = ITEMS.register("diamond_battle_knife", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> DIAMOND_RAPIER = ITEMS.register("diamond_rapier", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> DIAMOND_KATANA = ITEMS.register("diamond_katana", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
@@ -91,7 +92,7 @@ public class ArmedFangsItems {
     public static final RegistryObject<Item> DIAMOND_SPOON = ITEMS.register("diamond_spoon", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> DIAMOND_FORK = ITEMS.register("diamond_fork", () -> new SwordItem(Tiers.DIAMOND, -1, -1f, new Item.Properties()));
 
-    public static final RegistryObject<Item> NETHERITE_SCYTHE = ITEMS.register("netherite_scythe", () -> new SwordItem(Tiers.NETHERITE, -1, -1f, new Item.Properties()));
+    public static final RegistryObject<Item> NETHERITE_SCYTHE = ITEMS.register("netherite_scythe", () -> new ScytheItem(Tiers.NETHERITE, -1, -1f, new Item.Properties(), 1, 1));
     public static final RegistryObject<Item> NETHERITE_BATTLE_KNIFE = ITEMS.register("netherite_battle_knife", () -> new SwordItem(Tiers.NETHERITE, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> NETHERITE_RAPIER = ITEMS.register("netherite_rapier", () -> new SwordItem(Tiers.NETHERITE, -1, -1f, new Item.Properties()));
     public static final RegistryObject<Item> NETHERITE_KATANA = ITEMS.register("netherite_katana", () -> new SwordItem(Tiers.NETHERITE, -1, -1f, new Item.Properties()));
